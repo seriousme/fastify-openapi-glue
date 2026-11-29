@@ -88,7 +88,7 @@ function runCommand(command, description) {
 	execSync(command, { stdio: "inherit" });
 }
 
-async function release() {
+function release() {
 	const { version: currentVersion } = getPackageJson();
 
 	if (isDryRun) {
@@ -139,7 +139,9 @@ async function release() {
 	}
 }
 
-release().catch((err) => {
+try {
+	release();
+} catch (err) {
 	console.error("\n❌ Release failed:", err.message);
 	process.exit(1);
-});
+}
