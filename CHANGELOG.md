@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- feat: add specValidator option to reuse a specification validator across registrations, see README.md
+
 ## [4.13.0] 27-11-2026
 
 ### Changed

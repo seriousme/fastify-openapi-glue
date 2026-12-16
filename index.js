@@ -116,13 +116,30 @@ function makeGenerateRoutes(config, resolver, security) {
 	};
 }
 
+function checkSpecValidator(specValidator) {
+	if (specValidator === undefined) {
+		return;
+	}
+	checkObject(specValidator, "specValidator");
+	if (
+		typeof specValidator.validate !== "function" ||
+		typeof specValidator.resolveRefs !== "function"
+	) {
+		throw new Error(
+			"'specValidator' parameter must be a Validator from @seriousme/openapi-schema-validator",
+		);
+	}
+}
+
 // this is the main function for the plugin
 async function plugin(instance, opts) {
+	checkSpecValidator(opts.specValidator);
 	const parser = new Parser();
 	const config = await parser.parse(opts.specification, {
 		addEmptySchema: opts.addEmptySchema ?? false,
 		addCookieSchema: opts.addCookieSchema ?? false,
 		noValidation: opts.noValidation ?? false,
+		specValidator: opts.specValidator,
 	});
 	checkParserValidators(instance, config.contentTypes);
 	if (opts.service) {

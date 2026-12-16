@@ -1,3 +1,4 @@
+import { Validator } from "@seriousme/openapi-schema-validator";
 import { expectTypeOf } from "expect-type";
 import type {
 	FastifyPluginAsync,
@@ -32,6 +33,7 @@ expectTypeOf<FastifyOpenapiGlueOptions>({
 	addEmptySchema: true,
 	addCookieSchema: false,
 	noValidation: false,
+	specValidator: new Validator(),
 });
 
 // Test operation resolver returning handler function

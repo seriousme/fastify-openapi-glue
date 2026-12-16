@@ -1,5 +1,6 @@
 /// <reference types="node" />
 
+import type { Validator } from "@seriousme/openapi-schema-validator";
 import type {
 	FastifyPluginAsync,
 	FastifyReply,
@@ -30,6 +31,13 @@ export interface FastifyOpenapiGlueOptions {
 	 */
 	addCookieSchema?: boolean;
 	noValidation?: boolean;
+	/**
+	 * A Validator from @seriousme/openapi-schema-validator to validate the specification with.
+	 * A Validator compiles the OpenAPI meta-schema once per OpenAPI version and keeps it,
+	 * so passing the same instance to every registration saves recompiling it each time.
+	 * Ignored when `noValidation` is true.
+	 */
+	specValidator?: Validator;
 }
 
 declare const fastifyOpenapiGlue: FastifyPluginAsync<FastifyOpenapiGlueOptions>;
