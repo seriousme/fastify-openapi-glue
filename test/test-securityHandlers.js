@@ -7,9 +7,11 @@ import { Service } from "./service.js";
 const serviceHandlers = new Service();
 
 const noStrict = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };

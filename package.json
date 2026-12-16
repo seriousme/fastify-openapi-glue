@@ -39,7 +39,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.9",
 		"expect-type": "^1.4.0",
-		"fastify": "^5.12.8",
+		"fastify": "^6.0.0-alpha.7",
 		"fastify-cli": "^8.0.4",
 		"typescript": "^7.0.2"
 	},

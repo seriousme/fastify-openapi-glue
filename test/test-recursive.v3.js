@@ -17,9 +17,11 @@ const recursive2Spec = localFile("./test-openapi-v3-recursive2.yaml");
 const recursive3Spec = localFile("./test-openapi-v3-recursive3.yaml");
 
 const noStrict = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };

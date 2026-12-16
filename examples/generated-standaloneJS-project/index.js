@@ -729,9 +729,11 @@ async function generateRoutes(fastify, _opts) {
 }
 
 export const options = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };

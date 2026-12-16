@@ -9,9 +9,11 @@ import testSpec from "./test-openapi-v3-cookie-param.json" with {
 const serviceHandlers = new Service();
 
 const noStrict = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };

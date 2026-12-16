@@ -17,9 +17,11 @@ export default async function (fastify, opts) {
 }
 
 export const options = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };

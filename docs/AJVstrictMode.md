@@ -46,9 +46,11 @@ If your code is a Fastify plug-in then adding:
 
 ```javascript
 export const options = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };
@@ -69,9 +71,11 @@ option to AJV:
 ```javascript
 import Fastify from "fastify";
 const fastify = Fastify({
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 });

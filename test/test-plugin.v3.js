@@ -15,9 +15,11 @@ const testSpecYAML = localFile("./test-openapi.v3.yaml");
 const serviceHandlers = new Service();
 
 const noStrict = {
-	ajv: {
-		customOptions: {
-			strict: false,
+	schemaController: {
+		validatorOptions: {
+			customOptions: {
+				strict: false,
+			},
 		},
 	},
 };
