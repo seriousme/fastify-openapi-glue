@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- chore: added tips to speed up testing to documentation
+
 ## [4.13.0] 27-11-2026
 
 ### Changed
