@@ -56,7 +56,7 @@ function updateChangelog(newVersion) {
 	const dateString = `${day}-${month}-${year}`;
 
 	const unreleasedHeader = "## [Unreleased]";
-	const newReleaseHeader = `## [Unreleased]\n\n## [${newVersion}] ${dateString}`;
+	const newReleaseHeader = `## [Unreleased]\n\n### Changed\n\n#### [${newVersion}] ${dateString}`;
 
 	if (!changelog.includes(unreleasedHeader)) {
 		throw new Error(
