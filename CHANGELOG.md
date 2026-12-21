@@ -4,7 +4,9 @@
 
 ### Changed
 
-- chore: added tips to speed up testing to documentation
+- chore: added tips to speed-up testing to documentation
+- chore: removed dead link from README.md
+- chore: tighten contribution guidelines wrt agents
 
 ## [4.13.0] 27-11-2026
 
