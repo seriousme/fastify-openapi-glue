@@ -4,10 +4,13 @@ on:
   schedule:
     - cron: "5 12 1 1 *"
 
+permissions:
+  contents: write
+
 jobs:
   update_license:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
       - name: Update license year
-        run: .github/workflows/update_license.sh
+        run: .github/workflows/update-license-year.sh
